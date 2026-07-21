@@ -1,10 +1,11 @@
-# ChestMailer
+﻿# ChestMailer
 
-Automatisches Einfügen von Prized Equipment Chests in Mails
+Haengt relevante Ausruestungstruhen im Briefkasten automatisch an
 
 ## Information
 
-- **Version:** 1.1
+- **Version:** 12.0.5
+- **Author:** enjoymygripz
 - **CurseForge:** https://www.curseforge.com/wow/addons/chestmailer
 
 ## Installation
@@ -15,4 +16,4 @@ Automatisches Einfügen von Prized Equipment Chests in Mails
 
 ## License
 
-See LICENSE file for details.
+See license/LICENSE file if present, otherwise All Rights Reserved by the author.

@@ -1,13 +1,8 @@
-## Interface: 110107
+## Interface: 120005
 ## Title: ChestMailer
-## Notes: Automatisches Einfügen von Prized Equipment Chests in Mails
-## Author: enjoymygripz
-## Version: 1.1
+## Notes: Haengt relevante Ausruestungstruhen im Briefkasten automatisch an
+## Author: OpenAI Codex
+## Version: 12.0.5
 ## SavedVariables: ChestMailerDB
-## DefaultState: enabled
-## X-Category: Mail
-## X-Website: 
-## X-Curse-Project-ID: 
-## X-WoWI-ID: 
 
 ChestMailer.lua
